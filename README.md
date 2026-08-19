@@ -5,11 +5,11 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shadowbey01" alt="shadowbey01" /></a> </p>
 
-- 🔭 I’m currently working on [Rise Script](https://discord.gg/shwx)
+- 🔭 I’m currently working on [Rise Script](https://discord.gg/WYRqtqma4F)
 
-- 👨‍💻 All of my projects are available at [https://github.com/ShadowBey01/SHWX-Team-Rise-Scripts](https://github.com/ShadowBey01/SHWX-Team-Rise-Scripts)
+- 👨‍💻 All of my projects are available at [Rise](https://github.com/ShadowBey01/Rise-Script)
 
-- 📫 How to reach me **https://discord.gg/shwx**
+- 📫 How to reach me **https://discord.gg/WYRqtqma4F**
 
 - ⚡ Fun fact **I like playing games and talking with my friends**
 
