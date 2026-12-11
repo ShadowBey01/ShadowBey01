@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shadowbey01" alt="shadowbey01" /></a> </p>
 
-- I’m currently working on [Rise Script](https://discord.gg/WYRqtqma4F)
+- I’m currently working on [Rise Script](https://discord.gg/risesoftware)
 
 - All of my projects are available at [Rise](https://github.com/ShadowBey01/Rise-Script)
 
